@@ -1,0 +1,592 @@
+/* HAEDER BG IMAGE */
+.header-bg-image {
+    background: url(../image/home-banner.jpg.webp) center/cover;
+    height: 100vh; 
+}
+
+/* CONTAINER */
+.container {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+/* NAVBAR */
+#all-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+    align-items: center;
+}
+
+nav a,
+.fa-magnifying-glass {
+    font: 600 14px arial;
+    color: #002347;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: .5sn;
+}
+
+nav i {
+    margin-left: 40px;
+}
+
+nav a:hover,
+.fa-magnifying-glass:hover {
+    color: #fdc632;
+}
+
+/* HEADER CONTENT */
+.header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+.header-content h2,
+h1 {
+    color: #002347;
+    text-transform: uppercase;
+}
+
+.header-content h2 {
+    font: 600 20px arial;
+
+}
+
+.header-content h1 {
+    font: 600 48px arial;
+    padding: 20px 0 30px;
+}
+
+.content-links a {
+    font: 600 13px arial;
+    text-transform: uppercase;
+    padding: 15px 43px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: .4s;
+}
+
+.content-links a[type="link-1"] {
+    background-color: #002347;
+    color: #fdc632;
+    border: 1px solid #002347;
+    margin-right: 8px;
+}
+
+.content-links a[type="link-2"] {
+    background-color: #fdc632;
+    color: #002347;
+    margin-left: 8px;
+}
+
+.content-links a[type="link-1"]:hover {
+    background-color: transparent;
+    border: 1px solid #002347;
+    color: #002347;
+}
+
+.content-links a[type="link-2"]:hover {
+    background-color: #002347;
+    color: #fdc632;
+}
+
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+}
+
+.section-title h2 {
+    font: 600 36px arial;
+    color: #002347;
+    text-transform: capitalize;
+    margin-top: 100px;
+}
+
+.section-title p {
+    color: #7b838a;
+    font: italic 500 16px arial;
+    margin: 10px 0 70px;
+}
+
+/* SECTION-1 */
+#all-section-1-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-1-card {
+    background-color: #e3e3f085;
+    display: inline-block;
+    padding: 30px;
+    transition: .4s;
+}
+
+.section-1-card:hover {
+    box-shadow: 0 0 10px #80808071;
+}
+
+.section-1-card i {
+    font-size: 48px;
+    color: #002347;
+}
+
+.section-1-card h3 {
+    font: 600 20px arial;
+    color: #002347;
+    text-transform: capitalize;
+    margin: 20px 0 15px;
+}
+
+.section-1-card p {
+    color: #7b838a;
+    font: 500 16px arial;
+    line-height: 24px;
+}
+
+/* SECTION-2 */
+#all-section-2-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-image img {
+    width: 100%;
+}
+
+.section-2-card {
+    display: inline-block;
+    box-shadow: 0px 0px 30px rgba(153, 153, 153, 0.13);
+    transition: .5s;
+    width: 250px;
+}
+
+.section-2-card:hover {
+    box-shadow: 0 0 10px #80808071;
+}
+
+.section-text {
+    text-align: center;
+    padding: 20px 25px;
+    background-color: #fff;
+}
+
+.section-text h3 {
+    font: 600 20px arial;
+    color: #002347;
+    margin-bottom: 5px;
+}
+
+.section-text h6,
+p {
+    color: #7b838a;
+}
+
+.section-text h6 {
+    font: 500 14px arial;
+}
+
+.section-text p {
+    font: 400 16px arial;
+    line-height: 25px;
+    margin: 30px 0;
+}
+
+.section-text a {
+    color: #7b838a;
+    font-size: 16px;
+    margin-left: 10px;
+    transition: .5s;
+}
+
+.section-text a:hover {
+    color: #fdc632;
+}
+
+/* SECTION-3 */
+#all-section-3-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-3-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 430px;
+    padding: 50px 45px;
+    background-color: #fff;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    margin-bottom: 50px;
+}
+
+.section-3-card:hover {
+    box-shadow: 0 0 10px #80808071;
+}
+
+.section-3-image img {
+    width: 130px;
+    margin-right: 40px;
+    border-radius: 5px;
+}
+
+.section-3-text h3 {
+    font: 600 20px arial;
+    color: #002347;
+    margin-bottom: 15px;
+}
+
+.section-3-text p {
+    color: #7b838a;
+    font: 500 16px arial;
+    line-height: 24px;
+}
+
+/* FOOTER */
+.bg-color {
+    background-color: #002347;
+    padding: 130px 0;
+    margin-top: 130px;
+}
+
+#all-footer-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links h2,
+.subsribe h2 {
+    font: 600 18px arial;
+    color: #fff;
+    margin-bottom: 35px;
+}
+
+.footer-links li {
+    margin-bottom: 20px;
+}
+
+.subsribe {
+    margin-left: 60px;
+}
+
+.footer-links a,
+.subsribe p {
+    font: 500 16px arial;
+    color: #7b838a;
+    transition: .5sn;
+}
+
+.subsribe p {
+    margin-bottom: 25px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.subsribe ::placeholder {
+    text-transform: capitalize;
+    color: #7b838a;
+    font: 500 14px arial;
+}
+
+.subsribe input {
+    background-color: #334f6c;
+    border: 0;
+    outline: none;
+    padding: 12px 0 12px 15px;
+    width: 250px;
+}
+
+.subsribe button {
+    background-color: #fdc632;
+    padding: 10px 30px;
+    border: 0;
+    color: #002347;
+    font: 600 13px arial;
+    text-transform: uppercase;
+}
+
+#all-footer-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.footer-copyright h4 {
+    font: 500 16px arial;
+    color: #fff;
+}
+
+.footer-icon a {
+    background-color: #334f6c;
+    color: #a9bac9;
+    padding: 15px;
+    font-size: 15px;
+}
+
+.footer-icon a:hover {
+    background-color: #fdc632;
+    color: #002347;
+}
+
+
+/* CONTACT */
+
+.header-bg-image-2 {
+    background: url(../image/banner.jpg) center/cover;
+    height: 55vh;
+}
+
+.contact-header-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 35vh;
+}
+
+.contact-header-content h2 {
+    font: 600 48px arial;
+    color: #fff;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.contact-header-link a {
+    font: 500 16px arial;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.contact-map {
+    padding: 130px 0 100px;
+}
+
+/* CONTACT COLORLIB */
+.all-contact-colorlib {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 25vh;
+}
+
+.contact-colorlib i {
+    font-size: 20px;
+}
+
+.contact-colorlib h2 {
+    display: inline-block;
+    margin-left: 15px;
+    font: 600 17px arial;
+    text-transform: capitalize;
+}
+
+.contact-colorlib p {
+    margin: 5px 0 0 40px;
+    font: 500 14px arial;
+}
+
+#all-colorlib,
+form {
+    display: flex;
+    justify-content: space-between;
+}
+
+form input,
+textarea {
+    padding: 10px 0 10px 20px;
+    outline: none;
+    border: 1px solid #eeeeee;
+    width: 350px;
+    margin-right: 30px;
+}
+
+::placeholder {
+    font: 500 13px arial;
+    color: #002347;
+}
+
+input[type="submit"] {
+    background-color: #fdc632;
+    padding: 17px 0;
+    width: 200px;
+    border-radius: 8px;
+    text-transform: uppercase;
+    font: 600 13px arial;
+    color: #002347;
+    transition: .5sn;
+}
+
+input[type="submit"]:hover {
+    background-color: #002347;
+    color: #fdc632;
+}
+
+.message-submit {
+    text-align: end;
+    margin-top: 30px;
+}
+
+/* ABOUT SECTION-1  */
+#all-section-1-about {
+    display: flex;
+    align-items: center;
+    padding-top: 130px;
+}
+
+.section-1-about-image {
+    height: 50%;
+    width: 50%;
+}
+
+.section-1-about-text {
+    background-color: #fff;
+    display: inline-block;
+    border: 10px solid #f9f9ff;
+    border-radius: 10px;
+    padding: 60px 90px;
+    width: 50%;
+}
+
+.section-1-about-text h2 {
+    color: #002347;
+    font: 600 30px arial;
+    margin-bottom: 15px;
+}
+
+.section-1-about-text p {
+    font: 500 16px arial;
+    line-height: 25px;
+    color: #7b838a;
+    margin-bottom: 30px;
+}
+
+.section-1-about-text a {
+    font: 500 14px arial;
+    display: inline-block;
+    color: #002347;
+    background-color: #fdc632;
+    padding: 14px 45px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: .5s;
+}
+
+.section-1-about-text a:hover {
+    background-color: #002347;
+    color: #fdc632;
+}
+
+/* ABOUT-SECTION-2 */
+.about-section-2-bg-image {
+    background-color: #002347;
+    height: 85vh;
+}
+
+/* PAGES-SECTION-2 */
+.section-2-pages-bg-color {
+    background-color: #002347;
+    margin-top: 130px;
+}
+#all-section-2-pages{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 130px 0;
+}
+.section-2-pages-text h2 {
+    font: 600 42px arial;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.section-2-pages-text p {
+    font: 500 16px arial;
+    line-height: 25px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.all-section-2-pages-boxs{
+    display: flex;
+    gap: 15px;
+}
+.section-2-pages-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 150px;
+    height: 110px;
+    background-color: #334f6c;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 5px;
+    margin-top: 65px;
+}
+.box-number{
+    font: 600 40px arial;
+    color: #fff;
+}
+.box-text{
+    font: 500 14px arial;
+    color: #fff;
+    padding: 17px 0 0 5px;
+}
+.section-2-pages-courses{
+    width: 330px;
+    padding: 50px 10px;
+    text-align: center;
+    background-color: #fff;
+}
+.section-2-pages-courses h2{
+    font: 600 24px arial;
+    color: #002347;
+    padding-bottom: 5px;
+}
+.section-2-pages-courses p{
+    color: #7b838a;
+    font: 400 16px arial;
+    margin-bottom: 16px;
+}
+.courses-contact input{
+    padding: 12px;
+    border: 0;
+    border-bottom: 1px solid #eeeeee;
+    outline: none;
+}
+::placeholder{
+    color: #7b838a;
+    font: 500 15px arial;
+}
+.courses-contact{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 25px;
+    width: 280px;
+}
+.courses-contact input[type="submit"]{
+    font: 600 14px arial;
+    color: #002347;
+    border-radius: 5px;
+    background-color: #fdc632;
+    padding: 15px 50px;
+    margin-top: 15px;
+    width: 100%;
+    transition: .5s;
+}
+.courses-contact input[type="submit"]:hover{
+    background-color: #002347;
+    color: #fdc632;
+}
